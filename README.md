@@ -246,9 +246,11 @@ The application is prepared for Vercel (frontend), Render (API), and Cloud Fires
 
 ### Deployment URLs
 
-- Frontend: not deployed yet — add the Vercel URL after deployment.
-- API: not deployed yet — add the Render URL after deployment.
-- Health check: `https://<your-api-host>/api/health`.
+### Deployment URLs
+
+- Frontend: https://leave-management-chi-sooty.vercel.app
+- Backend API: https://leave-management-rhuy.onrender.com
+- API Health Check: https://leave-management-rhuy.onrender.com/api/health
 
 ## Project structure
 
