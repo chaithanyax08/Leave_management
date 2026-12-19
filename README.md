@@ -42,6 +42,22 @@ Cloud Firestore
 
 The browser application and API can be deployed independently. The frontend reads the API base URL from `VITE_API_URL`; the API only allows browser origins listed in `CLIENT_ORIGIN`. The API authenticates with a Firebase service account and uses Firestore transactions for atomic account creation and leave approvals.
 
+## Live Demo Access
+
+**Application URL:**  
+https://leave-management-chi-sooty.vercel.app
+
+### Employee Login
+- Sign-in: https://leave-management-chi-sooty.vercel.app/login
+- Registration: https://leave-management-chi-sooty.vercel.app/register
+- Email: YOUR_EMPLOYEE_EMAIL
+- Password: YOUR_EMPLOYEE_PASSWORD
+
+### Admin Login
+- Sign-in: https://leave-management-chi-sooty.vercel.app/admin/login
+- Email: chaithanyacs24@gmail.com
+- Password: Chaithanya@2429
+
 ## Technology stack
 
 | Area | Technologies |
