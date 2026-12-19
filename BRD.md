@@ -232,6 +232,7 @@ The repository includes `vercel.json` and `render.yaml`. The actual deployment U
 
 ### Deployment URL record
 
-- Frontend URL: pending initial deployment.
-- API URL: pending initial deployment.
-- Health endpoint: `https://<api-host>/api/health`.
+Frontend URL: https://leave-management-chi-sooty.vercel.app
+Backend API URL: https://leave-management-rhuy.onrender.com
+Health Check Endpoint: https://leave-management-rhuy.onrender.com/api/health
+GitHub Repository: https://github.com/chaithanyax08/Leave_management
